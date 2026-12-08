@@ -1,0 +1,5 @@
+{
+  // SG multi-stop router bot.
+  // No Mini App front-end yet. When the map UI lands, add:
+  //   "static": { "source": "dist", "spa": true }
+}

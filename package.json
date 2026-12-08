@@ -1,0 +1,20 @@
+{
+  "name": "sg-multistop-bot",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "@sgmultistopbot: multi-stop, TSP-style route planner for Singapore on Telegram, using OneMap (SLA) data. Runs on Render (free tier); tgcloud/ keeps the Telegram Serverless port ready.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.0"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.2.0"
+  }
+}
